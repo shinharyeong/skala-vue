@@ -1,0 +1,59 @@
+@import './base.css';
+
+/* Toss 스타일 디자인 토큰 */
+:root {
+  --toss-blue: #3182f6;
+  --toss-blue-strong: #2272eb;
+  --toss-blue-soft: #eaf3fe;
+  --toss-bg: #f2f4f6;
+  --toss-card: #ffffff;
+  --toss-text: #191f28;
+  --toss-text-secondary: #8b95a1;
+  --toss-text-tertiary: #b0b8c1;
+  --toss-line: #f2f4f6;
+  --toss-red: #f04452;
+  --toss-red-soft: #fef0f1;
+  --toss-radius-lg: 24px;
+  --toss-radius-md: 16px;
+  --toss-radius-sm: 12px;
+  --toss-radius-pill: 999px;
+  --toss-shadow-sm: 0 2px 8px rgba(25, 31, 40, 0.05);
+  --toss-shadow-md: 0 8px 24px rgba(25, 31, 40, 0.08);
+
+  /* Element Plus 색상을 Toss 블루로 오버라이드 */
+  --el-color-primary: #3182f6;
+  --el-color-primary-light-3: #6fa8f9;
+  --el-color-primary-light-5: #98c1fb;
+  --el-color-primary-light-7: #c1dafc;
+  --el-color-primary-light-8: #d6e6fd;
+  --el-color-primary-light-9: #eaf3fe;
+  --el-color-primary-dark-2: #2768c5;
+
+  /* Element Plus 모서리도 Toss 스타일(더 둥글게)로 오버라이드 */
+  --el-border-radius-base: 12px;
+  --el-border-radius-small: 8px;
+  --el-border-radius-round: 999px;
+}
+
+/* el-empty 설명 문구를 Toss 톤으로 */
+.el-empty__description p {
+  color: var(--toss-text-tertiary);
+  font-size: 14px;
+}
+
+body {
+  background: var(--toss-bg);
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    'Pretendard',
+    'Segoe UI',
+    Roboto,
+    'Apple SD Gothic Neo',
+    'Noto Sans KR',
+    sans-serif;
+}
+
+#app {
+  min-height: 100vh;
+}
